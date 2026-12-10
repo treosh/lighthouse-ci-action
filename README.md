@@ -10,7 +10,7 @@ It is built in collaboration between Lighthouse Team, Treo (web performance moni
 
 **Features**:
 
-- ✅ Audit URLs using Lighthouse v12.6
+- ✅ Audit URLs using Lighthouse v13.8
 - 🎯 Test performance with Lighthouse CI assertions or performance budgets
 - 😻 See failed results in the action interface
 - 💾 Upload results to a private LHCI server, Temporary Public Storage, or as artifacts
@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Audit URLs using Lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             https://example.com/
@@ -79,7 +79,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run Lighthouse on urls and validate with lighthouserc
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: 'https://exterkamp.codes/'
           configPath: './lighthouserc.json'
@@ -118,7 +118,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run Lighthouse on urls and upload data to private lhci server
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: 'https://example.com/'
           serverBaseUrl: ${{ secrets.LHCI_SERVER_URL }}
@@ -148,7 +148,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run Lighthouse on urls with lighthouserc
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: 'https://example.com/'
           configPath: './lighthouserc.json'
@@ -207,7 +207,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run Lighthouse against a static dist dir
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           # no urls needed, since it uses local folder to scan .html files
           configPath: './lighthouserc.json'
@@ -251,7 +251,7 @@ jobs:
         with:
           site_name: 'gallant-panini-bc8593'
       - name: Audit URLs using Lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ steps.netlify.outputs.url }}
@@ -278,7 +278,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run Lighthouse and test budgets
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             https://pr-$PR_NUMBER.staging-example.com/
@@ -310,7 +310,7 @@ jobs:
       - uses: actions/checkout@v6
       - run: npm install # install dependencies, that includes Lighthouse plugins
       - name: Audit URLs with Field Performance Plugin
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             https://www.example.com/
@@ -369,9 +369,9 @@ jobs:
 
 <details>
   <summary>GitHub Action workflow on self-hosted GitHub runner (e.g. on-premise)</summary>
-  
-#### main.yml  
-  
+
+#### main.yml
+
 ```yml
 name: Lighthouse CI
 on: push
@@ -390,14 +390,14 @@ jobs:
           node-version: ${{YOUR_REQUIRED_NODE_JS_VERSION}}
 
       - name: Audit URLs using Lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             https://example.com/
             https://example.com/blog
         [...]
 
-````
+```
 
 [Learn more about hosted runners](https://docs.github.com/en/actions/hosting-your-own-runners/about-self-hosted-runners)
 
@@ -433,11 +433,10 @@ jobs:
 
       - name: Lighthouse CI Action
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ steps.urls.outputs.urls }}
-
 ```
 
 </details>
@@ -457,7 +456,7 @@ urls: |
   https://example.com/
   https://example.com/blog
   https://example.com/pricing
-````
+```
 
 #### `uploadArtifacts` (default: false)
 

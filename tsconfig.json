@@ -1,8 +1,8 @@
 {
   "compilerOptions": {
     "noEmit": true,
-    "moduleResolution": "node",
-    "module": "ES2022",
+    "moduleResolution": "nodenext",
+    "module": "nodenext",
     "resolveJsonModule": true,
     "target": "ES2022",
     "allowJs": true,
@@ -11,7 +11,8 @@
     "strictNullChecks": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "esModuleInterop": true
+    "esModuleInterop": true,
+    "types": ["node"]
   },
   "include": ["src", "types"]
 }

@@ -1,30 +1,30 @@
 {
   "name": "lighthouse-ci-action",
-  "version": "12.6.1",
+  "version": "13.8.0",
   "license": "MIT",
   "description": "Run Lighthouse in CI using Github Actions",
   "repository": "treosh/lighthouse-ci-action",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19"
   },
   "scripts": {
     "test": "prettier -c src/** package.json README.md && tsc -p ."
   },
   "dependencies": {
-    "@actions/artifact": "^6.2.1",
-    "@actions/core": "^3.0.0",
-    "@actions/github": "^9.0.0",
-    "@lhci/cli": "^0.15.1",
-    "@lhci/utils": "^0.15.1",
+    "@actions/artifact": "^6.3.1",
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@lhci/cli": "^0.17.0",
+    "@lhci/utils": "^0.17.0",
     "is-windows": "^1.0.2",
-    "lodash-es": "^4.17.23"
+    "lodash-es": "^4.18.1"
   },
   "devDependencies": {
     "@types/is-windows": "^1.0.2",
     "@types/lodash-es": "^4.17.12",
-    "@types/node": "24.0.0",
-    "prettier": "^3.8.1",
-    "typescript": "^5.9.3"
+    "@types/node": "24.19.5",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
   }
 }

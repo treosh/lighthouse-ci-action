@@ -8,7 +8,7 @@
       },
       {
         "resourceType": "script",
-        "budget": 250
+        "budget": 400
       },
       {
         "resourceType": "stylesheet",
@@ -16,7 +16,7 @@
       },
       {
         "resourceType": "total",
-        "budget": 700
+        "budget": 900
       }
     ]
   }

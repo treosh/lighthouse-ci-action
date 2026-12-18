@@ -32,6 +32,7 @@ domain Network
       CSPViolationReport
       Preflight
       FedCM
+      EmailVerification
       Other
 
   # Unique loader identifier.
@@ -219,6 +220,9 @@ domain Network
       experimental optional boolean isSameSite
       # True when the resource request is ad-related.
       experimental optional boolean isAdRelated
+      # The provenance of an ad resource request, if it is ad-related and
+      # provenance is available.
+      experimental optional AdProvenance adProvenance
 
   # Details of a signed certificate timestamp (SCT).
   type SignedCertificateTimestamp extends object
@@ -546,6 +550,7 @@ domain Network
         SignedExchange
         preflight
         FedCM
+        EmailVerification
         other
       # Initiator JavaScript stack trace, set for Script only.
       # Requires the Debugger domain to be enabled.
@@ -2105,6 +2110,7 @@ domain Network
       AttestationCertificationError
       AttestationSigningError
       FederatedRegistrationRedirected
+      CrossSiteRefreshSessionConfig
   # LINT.ThenChange(//content/browser/devtools/protocol/network_handler.cc:DeviceBoundSessionFetchResult)
 
   # Details about a failed device bound session network request.

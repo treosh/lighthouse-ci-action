@@ -1,6 +1,6 @@
 {
   "name": "lighthouse-ci-action",
-  "version": "13.8.0",
+  "version": "13.9.0",
   "license": "MIT",
   "description": "Run Lighthouse in CI using Github Actions",
   "repository": "treosh/lighthouse-ci-action",
@@ -15,8 +15,8 @@
     "@actions/artifact": "^6.3.1",
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@lhci/cli": "^0.17.0",
-    "@lhci/utils": "^0.17.0",
+    "@lhci/cli": "^0.18.0",
+    "@lhci/utils": "^0.18.0",
     "is-windows": "^1.0.2",
     "lodash-es": "^4.18.1"
   },

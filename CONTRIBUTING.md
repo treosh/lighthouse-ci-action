@@ -51,7 +51,7 @@ Based on semver and https://github.com/actions/toolkit/blob/master/docs/action-v
 Update tag:
 
 ```bash
-git tag 13.8.0
+git tag 13.9.0
 git tag -fa v13 -m "Update v13 tag"
 git push origin v13 --force
 ```

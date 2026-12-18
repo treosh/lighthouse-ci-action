@@ -169,19 +169,20 @@ This is then referenced by the `lighthouserc` file in the `configPath`.
 #### lighthouserc.json
 
 ```json
-{ "ci": { "collect": { "numberOfRuns": 1, "settings": { "configPath": "./lighthouse-config.js" } } } }
+{ "ci": { "collect": { "numberOfRuns": 1, "settings": { "configPath": "./lighthouse-config.mjs" } } } }
 ```
 
 Then put all the custom Lighthouse config in the file referenced in the `lighthouserc`.
 
-#### lighthouse-config.js
+#### lighthouse-config.mjs
 
 ```javascript
-module.exports = {
+export default {
   extends: 'lighthouse:default',
   settings: {
-    emulatedFormFactor: 'desktop',
-    audits: [{ path: 'metrics/first-contentful-paint', options: { scorePODR: 800, scoreMedian: 1600 } }],
+    formFactor: 'desktop',
+    screenEmulation: { mobile: false, width: 1350, height: 940, deviceScaleFactor: 1, disabled: false },
+    throttling: { rttMs: 40, throughputKbps: 10240, cpuSlowdownMultiplier: 1 },
   },
 }
 ```

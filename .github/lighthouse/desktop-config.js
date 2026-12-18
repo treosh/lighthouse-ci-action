@@ -1,14 +1,18 @@
-module.exports = {
+// Mirrors Lighthouse's built-in desktop preset (lighthouse/core/config/desktop-config.js)
+export default {
   extends: 'lighthouse:default',
   settings: {
-    emulatedFormFactor: 'desktop',
-    throttling: { rttMs: 40, throughputKbps: 10240, cpuSlowdownMultiplier: 1 },
-    audits: [
-      { path: 'metrics/first-contentful-paint', options: { scorePODR: 800, scoreMedian: 1600 } },
-      { path: 'metrics/first-meaningful-paint', options: { scorePODR: 800, scoreMedian: 1600 } },
-      { path: 'metrics/speed-index', options: { scorePODR: 1100, scoreMedian: 2300 } },
-      { path: 'metrics/interactive', options: { scorePODR: 2000, scoreMedian: 4500 } },
-      { path: 'metrics/first-cpu-idle', options: { scorePODR: 2000, scoreMedian: 4500 } }
-    ]
-  }
+    formFactor: 'desktop',
+    throttling: {
+      rttMs: 40,
+      throughputKbps: 10240,
+      cpuSlowdownMultiplier: 1,
+      requestLatencyMs: 0,
+      downloadThroughputKbps: 0,
+      uploadThroughputKbps: 0,
+    },
+    screenEmulation: { mobile: false, width: 1350, height: 940, deviceScaleFactor: 1, disabled: false },
+    emulatedUserAgent:
+      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
+  },
 }
